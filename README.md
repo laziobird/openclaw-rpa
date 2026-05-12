@@ -29,8 +29,12 @@ Current AI Web、Computer、Workflow Agents are amazing but **fundamentally flaw
 * **⚡ Zero-Token Replay:** Compile Agent reasoning into pure Python. Save 100% of inference costs on daily repetitive tasks.Like: Instantly replay your recorded sequence in a live browser window.
 * **🔑 Session Persistence (#rpa-login):** Manually solve 2FA, QR codes, or SMS once. The tool auto-injects cookies into all future headless runs. **Bypass login walls forever.**
 * **🌐 HTTP API Recording:** Mix REST `GET/POST` calls with browser steps in a single, replayable script.
-* **📄 Native Office Automation:** Build-in `excel_write` and `word_write`. **No Microsoft Office installation required.** Perfect for Linux/Docker environments.
+* **📄 Native Office Automation:** Build-in `excel_write` and `word_write`. **No Microsoft Office installation required.** Works on macOS, Linux, and Windows without Office; also fits Linux/Docker deployments.
 * **🔗 Seamless Integration:** Designed as a powerful skill for the OpenClaw ecosystem but generates standard Python/Playwright code.
+
+### Platforms (runtime)
+
+**macOS, Linux, and Windows** — Recording and replay use Python 3, Playwright, and pure-Python libraries (`httpx`, `openpyxl`, `python-docx`); all of them support Windows. Use `python` / `py -3` from PowerShell or Command Prompt the same way you would `python3` on Unix. Paths such as `~/Desktop` are resolved with `Path.expanduser()` / `os.path.expanduser()` (on Windows this maps under your user profile, e.g. Desktop). Automated CI has focused on macOS and Linux; if you hit a Windows-only edge case, open an issue on GitHub.
 
 ---
 
@@ -52,7 +56,7 @@ Current AI Web、Computer、Workflow Agents are amazing but **fundamentally flaw
 | **Execution Speed** | Moderate | Slow (Inference latency) | **Instant (Native code execution)** |
 | **Stability** | Brittle (Breaks on UI changes) | Probabilistic (Prone to hallucinations) | **Deterministic (High reliability code)** |
 | **2FA Handling** | Extremely Complex | Costly (Requires live reasoning) | **Simple (One-time session capture)** |
-| **Environment** | Windows & MS Office | Flexible (But expensive) | **Cloud-Native (Linux/Docker ready)** |
+| **Environment** | Windows & MS Office | Flexible (But expensive) | **macOS / Linux / Windows — Python + Playwright; no MS Office; Docker-friendly** |
 | **Architecture** | Manual Flowcharts | Real-time Reasoning | **Reason Once → Compile → Replay** |
 
 </details>

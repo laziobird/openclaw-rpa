@@ -2,7 +2,7 @@
 name: openclaw-rpa
 language: en-US
 description: Record browser & local-file actions once; replay runs without the LLM—save $ vs AI browsing, faster, no hallucinations. github.com/laziobird/openclaw-rpa
-metadata: {"openclaw": {"emoji": "🤖", "os": ["darwin", "linux"]}}
+metadata: {"openclaw": {"emoji": "🤖", "os": ["darwin", "linux", "win32"]}}
 ---
 
 > **This file:** `en-US` (selected by `locale` in [config.json](config.json) or [config.example.json](config.example.json) if `config.json` is missing; Chinese: [SKILL.zh-CN.md](SKILL.zh-CN.md))

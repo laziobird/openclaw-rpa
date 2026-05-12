@@ -4,7 +4,7 @@ description: "Record browser, Excel, Word & API actions once — replay without 
 metadata:
   openclaw:
     emoji: "🤖"
-    os: ["darwin", "linux"]
+    os: ["darwin", "linux", "win32"]
     localeConfig: "config.json"
     instructionFiles:
       zh-CN: "SKILL.zh-CN.md"
@@ -82,6 +82,10 @@ Full protocol, state machine, **two-line signup** (task name + capability **A–
 ## Output
 
 Generated file is **ordinary Python** (`rpa/*.py`) — runs standalone with `python3`, editable, no OpenClaw dependency at replay time.
+
+## Runtime (OS)
+
+**macOS (`darwin`), Linux, and Windows (`win32`).** The skill metadata lists all three for marketplaces (e.g. [ClawHub](https://clawhub.ai/laziobird/openclaw-rpa#runtime)). Stack: Python 3 + Playwright + `httpx` / `openpyxl` / `python-docx` — all support Windows. Details: **README.md** → *Platforms (runtime)*.
 
 ## Scope
 

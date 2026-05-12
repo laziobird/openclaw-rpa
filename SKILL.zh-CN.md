@@ -1,7 +1,7 @@
 ---
 name: openclaw-rpa
 description: 录制浏览器网站与本机文件操作，自动生成可复用的 RPA 脚本；回放不调大模型，省费用、更快、少幻觉。支持 Excel / Word / HTTP API / 自动登录（Cookie 复用）。github.com/laziobird/openclaw-rpa
-metadata: {"openclaw": {"emoji": "🤖", "os": ["darwin", "linux"]}}
+metadata: {"openclaw": {"emoji": "🤖", "os": ["darwin", "linux", "win32"]}}
 ---
 
 > **本文件语言：** `zh-CN`（由 [config.json](config.json) 或缺失时的 [config.example.json](config.example.json) 中 `locale` 选择；英文全文见 [SKILL.en-US.md](SKILL.en-US.md)）

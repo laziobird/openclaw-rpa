@@ -28,8 +28,12 @@ https://github.com/user-attachments/assets/e3ed5b34-1ddb-43a6-af42-2d1a907d3564
 * **⚡ 零 Token 重放：** 将 Agent 的推理过程编译为纯 Python 代码。在日常重复任务中节省 100% 的推理成本。比如：在实时浏览器窗口中立即回放你录制的操作行为。
 * **🔑 会话保持与免登录 (#rpa-login)：** 手动解决一次 2FA、二维码或短信验证。工具会自动将 Cookie 注入到未来的所有无头（Headless）运行中。**永久绕过登录墙。**
 * **🌐 HTTP API 记录：** 在同一个可重放脚本中，将 REST `GET/POST` 请求与浏览器操作完美融合。
-* **📄 原生 Office 自动化：** 内置 `excel_write` 和 `word_write`。**无需安装 Microsoft Office。** 非常适合 Linux/Docker 环境。
+* **📄 原生 Office 自动化：** 内置 `excel_write` 和 `word_write`。**无需安装 Microsoft Office。** 在 macOS、Linux、Windows 上均可无 Office 运行，亦适合 Linux/Docker 部署。
 * **🔗 无缝集成：** 作为 OpenClaw 生态系统中的强大技能设计，同时生成标准的 Python/Playwright 代码。
+
+### 运行环境（平台）
+
+**支持 macOS、Linux 与 Windows。** 录制与回放依赖 Python 3、Playwright 及纯 Python 库（`httpx`、`openpyxl`、`python-docx`），上述栈在 Windows 上均有官方支持。在 Windows 上请用 PowerShell 或「命令提示符」执行 `python` / `py -3`（等价于 Unix 上的 `python3`）。示例中的 `~/Desktop` 等路径会通过 `Path.expanduser()` / `os.path.expanduser()` 解析（在 Windows 下通常对应用户目录下的「桌面」等）。自动化测试以 macOS / Linux 为主；若在 Windows 上遇到独有环境问题，欢迎在 GitHub 提 issue。
 
 ---
 
@@ -53,7 +57,7 @@ https://github.com/user-attachments/assets/e3ed5b34-1ddb-43a6-af42-2d1a907d3564
 | **执行速度** | **中等** | **缓慢** (受大模型推理延迟影响) | **极快 (代码级原生执行速度)** |
 | **稳定性** | **脆弱** (网页改版即失效) | **随机性** (存在模型幻觉风险) | **确定性 (高可靠代码执行)** |
 | **2FA 处理** | **极其复杂** | **昂贵** (需实时推理配合) | **简单 (Session 一次性捕获)** |
-| **部署环境** | **Windows & MS Office 依赖** | **灵活** (但运行成本高) | **云原生 (支持 Linux/Docker)** |
+| **部署环境** | **Windows & MS Office 依赖** | **灵活** (但运行成本高) | **macOS / Linux / Windows — Python + Playwright；无 Office；可 Docker** |
 | **技术架构** | 人工绘制流程图 | 实时在线推理 | **一次推理 → 编译 → 永久重放** |
 
 </details>
@@ -303,7 +307,7 @@ python3 rpa_manager.py env-check
 | **python-docx** | 录制与回放中的 **`word_write`**（安装包名是 `python-docx`，代码里 `from docx import Document`） |
 | **Chromium** | 由 `python -m playwright install chromium` 下载，**不属于** `pip` 包 |
 
-未列在表里的系统库：一般只需本机已有 Python 3.8+；macOS/Linux 常见环境即可。若只做纯网页录制且确定不用 Excel/Word，技术上可只装 `playwright`+`httpx`，但**推荐**仍使用完整 `requirements.txt`，避免 `record-step excel_write` 时报缺包。
+未列在表里的系统库：一般只需本机已有 Python 3.8+；**macOS / Linux / Windows** 常见环境即可。若只做纯网页录制且确定不用 Excel/Word，技术上可只装 `playwright`+`httpx`，但**推荐**仍使用完整 `requirements.txt`，避免 `record-step excel_write` 时报缺包。
 
 </details>
 

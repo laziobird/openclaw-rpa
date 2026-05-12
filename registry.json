@@ -11,6 +11,8 @@
   "携程酒店V3": "携程酒店v3.py",
   "自动登录V3": "自动登录v3.py",
   "reconciliationV2": "reconciliationv2.py",
-  "airbnb民宿比价分析v11": "airbnb民宿比价分析v11.py", 
-  "amazonbestseller": "amazonbestseller.py"
+  "airbnb民宿比价分析v11": "airbnb民宿比价分析v11.py",
+  "amazonbestseller": "amazonbestseller.py",
+  "豆瓣电影数据采集V1": "豆瓣电影数据采集v1.py",
+  "豆瓣数据采集-gemini-pro3-v1": "豆瓣数据采集_gemini_pro3_v1.py"
 }
